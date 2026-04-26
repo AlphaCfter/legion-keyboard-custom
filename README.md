@@ -47,12 +47,16 @@ Tested on:
 ## Building from Source
 Requires Rust and Git.
 
-1. Clone the repository:
+1. Install dependencies:
+   
+   For Fedora Workstation, see the [Fedora installation guide](docs/Fedora-Guide.md).
+
+2. Clone the repository:
    ```sh
    git clone https://github.com/KnightroParth/legion-keyboard-custom.git
    ```
 
-2. Build using cargo:
+3. Build using cargo:
    ```sh
    cargo build --release
    ```
